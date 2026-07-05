@@ -91,8 +91,8 @@ public class RestController {
         
         // Trigger SQL Injection Oracle
         try {
-            throw new java.sql.SQLException("Syntax error in SQL statement: " + payload);
-        } catch (java.sql.SQLException e) {
+            throw new java.sql.SQLSyntaxErrorException("Syntax error in SQL statement: " + payload);
+        } catch (java.sql.SQLSyntaxErrorException e) {
             // Ignore
         }
 
