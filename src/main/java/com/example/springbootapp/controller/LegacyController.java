@@ -1,11 +1,12 @@
 package com.example.springbootapp.controller;
 
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 
+@Slf4j
 @Controller
 public class LegacyController {
-    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(LegacyController.class);
 
     @GetMapping("/home")
     public String home() {

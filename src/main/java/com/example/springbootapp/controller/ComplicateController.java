@@ -5,7 +5,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.HashMap;
 import java.util.Map;
 
-@org.springframework.web.bind.annotation.RestController
+@RestController
 public class ComplicateController {
 
     @PostMapping(

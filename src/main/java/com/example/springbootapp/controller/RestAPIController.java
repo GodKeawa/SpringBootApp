@@ -3,6 +3,8 @@ package com.example.springbootapp.controller;
 import com.example.springbootapp.dto.UserDto;
 import com.example.springbootapp.service.GreetingService;
 import javax.validation.Valid;
+
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -11,9 +13,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.HashMap;
 
-@org.springframework.web.bind.annotation.RestController
-public class RestController {
-    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(RestController.class);
+@Slf4j
+@RestController
+public class RestAPIController {
 
     private final GreetingService greetingService;
 
@@ -30,7 +32,7 @@ public class RestController {
     }
 
     @Autowired
-    public RestController(GreetingService greetingService) {
+    public RestAPIController(GreetingService greetingService) {
         this.greetingService = greetingService;
     }
 
